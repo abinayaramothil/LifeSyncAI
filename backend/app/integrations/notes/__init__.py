@@ -1,0 +1,1 @@
+"""Persistent Personal Notes integration."""
